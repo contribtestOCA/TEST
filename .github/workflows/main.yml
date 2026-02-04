@@ -1,0 +1,28 @@
+name: Welcome First-Time Contributor
+
+on:
+  issues:
+    types: opened
+  pull_request_target:
+    types: opened
+
+permissions: {}
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write # Required to post comments and labels on issues
+      pull-requests: write # Required to post comments and labels on PRs
+    steps:
+      - uses: dixmit/first-contribution@2.0.0
+        with:
+          labels: first-contribution
+          issue-opened-msg: |
+            ### Hey @{fc-author}! :wave:
+
+            Thanks for opening your first issue. Welcome to the community! :heart:
+          pr-opened-msg: |
+            ### Hey @{fc-author}! :tada:
+
+            Thanks for opening your first pull request. We really appreciate it.
