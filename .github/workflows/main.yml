@@ -8,7 +8,7 @@ on:
 
 permissions: {}
 
-jobs:
+jobs: 
   welcome:
     runs-on: ubuntu-latest
     permissions:
